@@ -1,4 +1,5 @@
-# DataCard
+# DataCard: Patient Data ScoreCard, A Data Quality Evaluation Toolbox for Medical Datasets
+
 Autonomous Evaluation of Whole Slide Imaging (WSI) and Radiology Imaging Dataset Quality, 
 a suite of software tools for comprehensive dataset evaluation and summarization with respect to correctness, completeness, coverage, and consistency
 
