@@ -49,7 +49,7 @@ Repository link: [HistoART](https://github.com/DIDSR/HistoART)
 
 [**`MammoQC`**](https://github.com/DIDSR/MammoQC) is an in-development Python-based toolkit designed to automatically identify common image quality issues and artifacts in Digital Mammography images. This code will be available once development is completed. 
 
-Repository link: [Correctness DM](https://github.com/DIDSR/MammoQC)
+Repository link: [MammoQC](https://github.com/DIDSR/MammoQC)
 
 ---
 
